@@ -1,0 +1,3 @@
+./src/batch-delogo/batch-delogo --input-folder ./videos_to_process \
+     --output-folder ./processed_videos --config ./video_layouts.json \
+     --auto-detect

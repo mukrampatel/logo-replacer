@@ -1,0 +1,115 @@
+{
+  "images_dir": "overlay-images",
+  "reference_dir": "reference_images",
+  "detection_enabled": true,
+  "layouts": [
+    {
+      "id": "nxtwave_1080p",
+      "name": "NxtWave Videos (1920x1080)",
+      "resolution": {"width": 1920, "height": 1080},
+      "detections": [
+        {
+          "name": "Logo Bottom Right",
+          "reference_image": "nxt+ib-corner.png",
+          "replacement_image": "nxtwave_extended.png",
+          "search_quadrant": 3,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.0
+        }, 
+        {
+          "name": "Nxtwave With IB in Slide",
+          "reference_image": "nxt+ib_in_slide.png",
+          "replacement_image": "nxtwave_extended.png",
+          "search_quadrant": 4,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.0
+        },
+        {
+          "name": "Nxtwave With IB Small",
+          "reference_image": "nxt+ib_small.png",
+          "replacement_image": "nxtwave_extended.png",
+          "search_quadrant": 4,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.0
+        }, 
+        {
+          "name": "Nxtwave without TM in top left",
+          "reference_image": "nxtwave-top-left.png",
+          "replacement_image": "Top_left.png",
+          "search_quadrant": 1,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }, 
+        {
+          "name": "Small IBhub in leftcorner",
+          "reference_image": "Small Ibhubs.png",
+          "replacement_image": "Blue_space.png",
+          "search_quadrant": 1,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }, 
+        {
+          "name": "CCBP IN SLIDE",
+          "reference_image": "ccbp_in_slide.png",
+          "replacement_image": "nxtwave_extended.png",
+          "search_quadrant": 4,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.0
+        },
+        {
+          "name": "CCBP IN CENTER",
+          "reference_image": "ccbp_big.png",
+          "replacement_image": "nxtwave_extended.png",
+          "match_threshold": 0.6,
+          "replacement_scale": 1.0
+        },
+        {
+          "name": "CCBP and Nxtwave IN CENTER",
+          "reference_image": "Ib Hubs & Nxtwave.png",
+          "replacement_image": "Combined Nxtwave.png",
+          "match_threshold": 0.6,
+          "replacement_scale": 1.30
+        },
+        {
+          "name": "CCBP Written CENTER",
+          "reference_image": "IB_hubs_Written.png",
+          "replacement_image": "Blue_space.png",
+          "match_threshold": 0.6,
+          "replacement_scale": 1.50
+        },
+        {
+          "name": "IB HUbs Author In Slide",
+          "reference_image": "ib_hubs_author_v2.png",
+          "replacement_image": "nxtwave_circle_logo_replacement.png",
+          "search_quadrant": 2,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }, 
+        {
+          "name": "IB HUbs Author In Slide",
+          "reference_image": "ib_hubs_author_v2.png",
+          "replacement_image": "nxtwave_circle_logo_replacement.png",
+          "search_quadrant": 3,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }, 
+        {
+          "name": "IB HUbs Author In Slide",
+          "reference_image": "ib_hubs_author_v2.png",
+          "replacement_image": "nxtwave_circle_logo_replacement.png",
+          "search_quadrant": 4,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }, 
+        {
+          "name": "IB HUbs Full Screen",
+          "reference_image": "ibhubs_full_screen.png",
+          "replacement_image": "nxtwave_circle_logo_replacement.png",
+          "search_quadrant": 2,
+          "match_threshold": 0.6,
+          "replacement_scale": 1.25
+        }
+      ]
+    }
+  ]
+}
